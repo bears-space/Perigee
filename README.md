@@ -1,2 +1,2 @@
 # PERIGEE
-PERIGEE - *(Protocol Engine and Radio Interface for Ground-to-air Embedded Exchange)*
+PERIGEE - *(Pseudo Ethernet and Radio Interface for Ground-to-air Embedded Exchange)*
